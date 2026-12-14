@@ -99,16 +99,6 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nSalahdine Parnasse\n\nOrganisation : UFC
 LOCATION:Accor Arena\, Paris\, France
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🥊 UFC — Alex Pereira
-DTSTART:20261213T020000Z
-UID:mma-calendar-https-next-fight-com-en-event-ufc-335
-CATEGORIES:MMA\,UFC
-DESCRIPTION:⭐ COMBATTANT SUIVI\nAlex Pereira\n\nOrganisation : UFC\n\nÉ
- vénement : UFC 335: Oliveira vs. Lopes — Full Results\, Fight Card & Wi
- nners\n\nCalendrier :\nhttps://next-fight.com/en/event/ufc-335
-URL:https://next-fight.com/en/event/ufc-335
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🥊 UFC — Salahdine Parnasse
 DTSTART:20270207T000000
 UID:mma-calendar-https-next-fight-com-en-event-ufc-fight-night-sydney-2027
@@ -118,5 +108,15 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nSalahdine Parnasse\n\nOrganisation : UFC
   Card\, Date & Time\n\nCalendrier :\nhttps://next-fight.com/en/event/ufc-f
  ight-night-sydney-2027
 URL:https://next-fight.com/en/event/ufc-fight-night-sydney-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🥊 UFC — Khamzat Chimaev
+DTSTART:20270220T000000
+UID:mma-calendar-https-next-fight-com-en-event-ufc-337-feb-20
+CATEGORIES:MMA\,UFC
+DESCRIPTION:⭐ COMBATTANT SUIVI\nKhamzat Chimaev\n\nOrganisation : UFC\n
+ \nÉvénement : UFC 337: Strickland vs. Imavov 2 — Full Fight Card\, Dat
+ e & Time\n\nCalendrier :\nhttps://next-fight.com/en/event/ufc-337-feb-20
+URL:https://next-fight.com/en/event/ufc-337-feb-20
 END:VEVENT
 END:VCALENDAR

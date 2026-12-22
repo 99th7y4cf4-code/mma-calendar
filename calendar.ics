@@ -17,7 +17,7 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nBenoit Saint Denis\n\nOrganisation : UFC
  nston vs. Preston La Grange @185\n• Jonathan Micallef vs. Sam Patterson 
  @170\n• Marwan Rahiki vs. JooSang Yoo @145\n• Kaan Ofli vs. Joanderson
   Brito @145\n\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
- \n\nAccurate as of Dec 20\, 4:54 AM EST
+ \n\nAccurate as of Dec 22\, 12:30 AM EST
 LOCATION:Afterpay Arena\, Sydney Olympic Park\, Australia
 END:VEVENT
 BEGIN:VEVENT
@@ -33,7 +33,7 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nNassourdine Imavov\n\nOrganisation : UFC
  andra vs. Brunno Ferreira @185\n• Jéssica Andrade (#11) vs. Tina Black 
  @115\n• Luis Hernandez vs. Mickey Gall @185\n• Billy Quarantillo vs. A
  dam Livingston @155\n• Mike Davis vs. Richie Miranda @155\n\nhttps://www
- .ufc.com/event/ufc-337\n\nAccurate as of Dec 20\, 4:54 AM EST
+ .ufc.com/event/ufc-337\n\nAccurate as of Dec 22\, 12:30 AM EST
 LOCATION:Kia Center\, Orlando\, United States
 END:VEVENT
 BEGIN:VEVENT
@@ -52,7 +52,7 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nAlex Pereira\n\nOrganisation : UFC\n\nMa
  -----------------\n• Jacqueline Cavalcanti (#9) vs. Michelle Montague (#
  11) @135\n• Malcolm Wellmaker vs. John Yannis @145\n• Angela Hill (#14
  ) vs. Shanelle Dyer @115\n• Roque Conceição vs. Nilson Rojas @125\n\nh
- ttps://www.ufc.com/event/ufc-335\n\nAccurate as of Dec 20\, 4:54 AM EST
+ ttps://www.ufc.com/event/ufc-335\n\nAccurate as of Dec 22\, 12:30 AM EST
 LOCATION:T-Mobile Arena\, Las Vegas\, United States
 END:VEVENT
 BEGIN:VEVENT
@@ -71,7 +71,7 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nCiryl Gane\n\nOrganisation : UFC\n\nMain
  n)\n--------------------\n• Jared Gordon vs. Melquizael Costa @155\n• 
  Macy Chiasson (#10) vs. Bia Mesquita (#11) @135\n• Alatengheili vs. Juan
   Diaz @135\n• Evan Elder vs. Samuel Sanches @155\n\nhttps://www.ufc.com/
- event/ufc-334\n\nAccurate as of Dec 20\, 4:54 AM EST
+ event/ufc-334\n\nAccurate as of Dec 22\, 12:30 AM EST
 LOCATION:Madison Square Garden\, New York\, United States
 END:VEVENT
 BEGIN:VEVENT
@@ -92,7 +92,7 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nMerab Dvalishvili\n\nOrganisation : UFC
  • Abubakar Vagaev vs. Jacob Malkoun @185\n• Bolaji Oki vs. Daniel Sant
  os @145\n• Kody Steele vs. Noah Gugnon @155\n• Iasmin Lucindo vs. Nico
  lle Caliari @115\n\nhttps://www.ufc.com/event/ufc-333\n\nAccurate as of De
- c 20\, 4:54 AM EST
+ c 22\, 12:30 AM EST
 LOCATION:Etihad Arena\, Yas Island/Yas West\, United Arab Emirates
 END:VEVENT
 BEGIN:VEVENT
@@ -112,8 +112,8 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nSalahdine Parnasse\n\nOrganisation : UFC
  Andrusca @145\n• Michael Aljarouj vs. Fabia Sintes @125\n• Nora Cornol
  le (#13) vs. Klaudia Syguła @135\n• Matthieu Duclos vs. Luis Felipe Dia
  s @185\n• Delphine Benouaich vs. Sofia Montenegro @115\n\nhttps://www.uf
- c.com/event/ufc-fight-night-september-05-2026\n\nAccurate as of Dec 20\, 4
- :54 AM EST
+ c.com/event/ufc-fight-night-september-05-2026\n\nAccurate as of Dec 22\, 1
+ 2:30 AM EST
 LOCATION:Accor Arena\, Paris\, France
 END:VEVENT
 BEGIN:VEVENT
@@ -126,6 +126,18 @@ DESCRIPTION:⭐ COMBATTANT SUIVI\nSalahdine Parnasse\n\nOrganisation : UFC
   Card\, Date & Time\n\nCalendrier :\nhttps://next-fight.com/en/event/ufc-f
  ight-night-sydney-2027
 URL:https://next-fight.com/en/event/ufc-fight-night-sydney-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🥊 UFC — Khamzat Chimaev
+DTSTART:20270213T000000
+UID:mma-calendar-https-next-fight-com-en-event-ufc-fight-night-299-pyfer-v
+ s-nickal
+CATEGORIES:MMA\,UFC
+DESCRIPTION:⭐ COMBATTANT SUIVI\nKhamzat Chimaev\n\nOrganisation : UFC\n
+ \nÉvénement : UFC Fight Night: Pyfer vs. Nickal — Full Fight Card\, Da
+ te & Time\n\nCalendrier :\nhttps://next-fight.com/en/event/ufc-fight-night
+ -299-pyfer-vs-nickal
+URL:https://next-fight.com/en/event/ufc-fight-night-299-pyfer-vs-nickal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🥊 UFC — Khamzat Chimaev
